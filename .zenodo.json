@@ -1,0 +1,33 @@
+{
+  "title": "Supplementary Material S1 - Comparison of In-Cavity and Rim-Mounted Tyre Sensors on Haul Trucks with an Ideal-Gas Plausibility Check and a Simulated Hysteresis Spray-Cooling Controller",
+  "upload_type": "software",
+  "description": "Supplementary material (code and data) of the paper \"Comparison of In-Cavity and Rim-Mounted Tyre Sensors on Haul Trucks with an Ideal-Gas Plausibility Check and a Simulated Hysteresis Spray-Cooling Controller\", submitted to the International Conference on Applied Innovations in IT (ICAIIT). The 84 dump-point tyre temperatures of Fig. 2 and Python scripts for the two-way ANOVA (eta2 and partial eta2), paired tests, Newey-West standard error and mixed model, and for the lumped thermal model with hysteresis relay, Arrhenius ageing index, sensitivity analysis and baselines (RK4, 10-s step). See README.txt in the archive for the contents and how to run the scripts (Python 3, numpy, scipy, pandas, statsmodels).",
+  "creators": [
+    {
+      "name": "Rakhimbaev, Zakhidjan",
+      "affiliation": "Tashkent State Transport University"
+    },
+    {
+      "name": "Ashurov, Obid",
+      "affiliation": "Tashkent State Transport University"
+    },
+    {
+      "name": "Abdimurodov, Shokhrukh",
+      "affiliation": "Tashkent State Transport University"
+    }
+  ],
+  "keywords": [
+    "off-the-road tyres",
+    "mining trucks",
+    "tyre pressure monitoring",
+    "tyre temperature",
+    "spray cooling",
+    "hysteresis control",
+    "Arrhenius ageing"
+  ],
+  "license": "MIT",
+  "notes": "Code (*.py) is released under the MIT License; data files (*.csv, *.json) under Creative Commons Attribution 4.0 International (CC BY 4.0). See LICENSE.",
+  "version": "1.0",
+  "language": "eng",
+  "access_right": "open"
+}

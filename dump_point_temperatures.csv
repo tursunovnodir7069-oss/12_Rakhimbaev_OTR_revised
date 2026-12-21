@@ -1,0 +1,85 @@
+system,truck,position,cycle,temperature_C
+KODA,386,Front L,1,63
+KODA,386,Front L,2,64
+KODA,386,Front L,3,65
+KODA,386,Front L,4,66
+KODA,386,Front L,5,67
+KODA,386,Front L,6,68
+KODA,386,Front L,7,69
+KODA,386,Front R,1,64
+KODA,386,Front R,2,65
+KODA,386,Front R,3,65
+KODA,386,Front R,4,67
+KODA,386,Front R,5,69
+KODA,386,Front R,6,70
+KODA,386,Front R,7,71
+KODA,386,Rear L in,1,57
+KODA,386,Rear L in,2,57
+KODA,386,Rear L in,3,58
+KODA,386,Rear L in,4,59
+KODA,386,Rear L in,5,60
+KODA,386,Rear L in,6,61
+KODA,386,Rear L in,7,62
+KODA,386,Rear L out,1,60
+KODA,386,Rear L out,2,61
+KODA,386,Rear L out,3,61
+KODA,386,Rear L out,4,62
+KODA,386,Rear L out,5,63
+KODA,386,Rear L out,6,65
+KODA,386,Rear L out,7,66
+KODA,386,Rear R in,1,60
+KODA,386,Rear R in,2,60
+KODA,386,Rear R in,3,61
+KODA,386,Rear R in,4,61
+KODA,386,Rear R in,5,64
+KODA,386,Rear R in,6,64
+KODA,386,Rear R in,7,66
+KODA,386,Rear R out,1,58
+KODA,386,Rear R out,2,58
+KODA,386,Rear R out,3,58
+KODA,386,Rear R out,4,59
+KODA,386,Rear R out,5,60
+KODA,386,Rear R out,6,61
+KODA,386,Rear R out,7,62
+TMS,387,Front L,1,35
+TMS,387,Front L,2,36
+TMS,387,Front L,3,36
+TMS,387,Front L,4,37
+TMS,387,Front L,5,37
+TMS,387,Front L,6,36
+TMS,387,Front L,7,35
+TMS,387,Front R,1,35
+TMS,387,Front R,2,35
+TMS,387,Front R,3,35
+TMS,387,Front R,4,35
+TMS,387,Front R,5,36
+TMS,387,Front R,6,35
+TMS,387,Front R,7,35
+TMS,387,Rear L in,1,42
+TMS,387,Rear L in,2,43
+TMS,387,Rear L in,3,43
+TMS,387,Rear L in,4,44
+TMS,387,Rear L in,5,44
+TMS,387,Rear L in,6,43
+TMS,387,Rear L in,7,44
+TMS,387,Rear L out,1,41
+TMS,387,Rear L out,2,42
+TMS,387,Rear L out,3,42
+TMS,387,Rear L out,4,43
+TMS,387,Rear L out,5,43
+TMS,387,Rear L out,6,42
+TMS,387,Rear L out,7,43
+TMS,387,Rear R in,1,40
+TMS,387,Rear R in,2,40
+TMS,387,Rear R in,3,40
+TMS,387,Rear R in,4,40
+TMS,387,Rear R in,5,41
+TMS,387,Rear R in,6,41
+TMS,387,Rear R in,7,42
+TMS,387,Rear R out,1,40
+TMS,387,Rear R out,2,42
+TMS,387,Rear R out,3,41
+TMS,387,Rear R out,4,41
+TMS,387,Rear R out,5,43
+TMS,387,Rear R out,6,42
+TMS,387,Rear R out,7,43

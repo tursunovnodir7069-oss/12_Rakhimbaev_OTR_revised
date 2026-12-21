@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the paper and this archived record."
+title: "Supplementary Material S1 - Comparison of In-Cavity and Rim-Mounted Tyre Sensors on Haul Trucks with an Ideal-Gas Plausibility Check and a Simulated Hysteresis Spray-Cooling Controller"
+type: software
+version: "1.0"
+license: MIT
+authors:
+  - family-names: "Rakhimbaev"
+    given-names: "Zakhidjan"
+    affiliation: "Tashkent State Transport University"
+  - family-names: "Ashurov"
+    given-names: "Obid"
+    affiliation: "Tashkent State Transport University"
+  - family-names: "Abdimurodov"
+    given-names: "Shokhrukh"
+    affiliation: "Tashkent State Transport University"
+keywords:
+  - "off-the-road tyres"
+  - "mining trucks"
+  - "tyre pressure monitoring"
+  - "tyre temperature"
+  - "spray cooling"
+  - "hysteresis control"
+  - "Arrhenius ageing"
