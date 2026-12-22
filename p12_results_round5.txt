@@ -1,0 +1,15 @@
+tau  uncooled peak mean A | cooled peak, ageing change (own uncooled run), duty %, water m3, activations
+0.8  82.1 74.4 4.34 | 70.3 -52% 39.7 1.14 12
+1.2  81.2 73.9 4.16 | 70.0 -51% 26.5 0.76 11
+1.6  80.5 73.4 3.98 | 70.0 -48% 18.5 0.53 9
+2.0  79.8 72.9 3.80 | 70.0 -45% 15.3 0.44 9
+3.0  78.5 71.7 3.39 | 70.0 -40% 9.3 0.27 5
+5.0  76.1 69.9 2.81 | 70.0 -29% 4.8 0.14 3
+delta T_ref rescaled so that the uncooled peak stays 80.5 C
+0.8 ref 33.7 | peak 80.5 mean 73.0 | 70.0 -47% 33.4 0.96 11
+1.6 ref 35.2 | peak 80.5 mean 73.4 | 70.0 -48% 18.6 0.54 10
+3.0 ref 37.3 | peak 80.5 mean 73.3 | 70.0 -47% 12.6 0.36 7
+5.0 ref 40.1 | peak 80.5 mean 72.9 | 70.0 -46% 8.7 0.25 5
+tau 0.8 starting temperatures {'front L': 63.0, 'front R': 64.0, 'rear L in': 56.9, 'rear L out': 60.1, 'rear R in': 60.0, 'rear R out': 58.1}
+tau 1.6 starting temperatures {'front L': 63.0, 'front R': 64.0, 'rear L in': 56.9, 'rear L out': 60.2, 'rear R in': 60.0, 'rear R out': 58.0}
+tau 5.0 starting temperatures {'front L': 63.1, 'front R': 64.0, 'rear L in': 56.8, 'rear L out': 60.2, 'rear R in': 60.0, 'rear R out': 58.0}

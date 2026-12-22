@@ -23,6 +23,10 @@ Run:  python3 p12_calibration.py ; python3 p12_sampling.py
 Note: p12_sampling.py computes the 48-min cycle phases in whole seconds and gives nine activations and 0.534 m3 in the base
 case, as in the paper; p12_thermal.py computes them in floating-point hours and gives ten activations and 0.535 m3.
 
+Added for round 5
+  p12_round5.py        Table 3: controller sensitivity to tau = 0.8-5 h; Sect. 3.3: six fitted starting temperatures
+  p12_results_round5.txt   its output.   Run:  python3 p12_round5.py
+
 Requirements: Python 3.10 or later and the packages in requirements.txt
 (tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.0, statsmodels 0.15).
 Section, table and equation numbers refer to the revised version of the paper.
