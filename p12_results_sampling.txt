@@ -1,0 +1,29 @@
+uncooled {'peak': np.float64(80.49480469015955), 'mean': np.float64(73.38757373282574), 'A': np.float64(3.9757861031731587), 'duty': np.float64(0.0), 'water': np.float64(0.0), 'act': 0}
+base 10 s                          peak 70.03  ageing -48.4%  duty 18.54%  water 0.534  act 9.0
+interval 15 s                      peak 70.07  ageing -48.4%  duty 18.56%  water 0.535  act 9.0
+interval 30 s                      peak 70.09  ageing -48.6%  duty 18.68%  water 0.538  act 9.0
+interval 60 s                      peak 70.16  ageing -48.6%  duty 18.75%  water 0.540  act 9.0
+interval 120 s                     peak 70.36  ageing -48.9%  duty 19.12%  water 0.551  act 9.0
+interval 10 s, noise 1 C           peak 69.18  ageing -49.4%  duty 19.92%  water 0.574  act 43.0
+interval 30 s, noise 1 C           peak 69.66  ageing -49.5%  duty 20.05%  water 0.577  act 22.5
+interval 60 s, noise 1 C           peak 70.06  ageing -49.6%  duty 20.21%  water 0.582  act 16.3
+interval 30 s, noise 1, MA5        peak 70.43  ageing -49.4%  duty 20.09%  water 0.579  act 10.6
+interval 60 s, noise 1, MA5        peak 70.63  ageing -49.0%  duty 19.81%  water 0.570  act 9.3
+band 1 C                           peak 70.04  ageing -42.7%  duty 15.30%  water 0.441  act 27.0
+band 1 C, 60 s, noise 1            peak 70.43  ageing -44.9%  duty 16.84%  water 0.485  act 64.3
+band 2 C                           peak 70.04  ageing -44.7%  duty 16.67%  water 0.480  act 14.0
+band 2 C, 60 s, noise 1            peak 70.22  ageing -46.3%  duty 17.72%  water 0.510  act 40.9
+band 3 C                           peak 70.03  ageing -46.8%  duty 18.19%  water 0.524  act 11.0
+band 3 C, 60 s, noise 1            peak 70.15  ageing -47.9%  duty 18.87%  water 0.544  act 25.2
+band 4 C                           peak 70.03  ageing -48.4%  duty 18.54%  water 0.534  act 9.0
+band 4 C, 60 s, noise 1            peak 70.06  ageing -49.6%  duty 20.21%  water 0.582  act 16.3
+band 6 C                           peak 70.02  ageing -51.0%  duty 21.16%  water 0.609  act 7.0
+band 6 C, 60 s, noise 1            peak 69.85  ageing -53.0%  duty 23.11%  water 0.666  act 10.9
+relay (no band), 10 s              peak 70.04  ageing -40.7%  duty 14.12%  water 0.407  act 586.0
+relay, 10 s, noise 1               peak 70.22  ageing -43.8%  duty 16.06%  water 0.463  act 500.9
+relay (no band), 30 s              peak 70.11  ageing -40.8%  duty 14.24%  water 0.410  act 198.0
+relay, 30 s, noise 1               peak 70.46  ageing -43.8%  duty 16.10%  water 0.464  act 169.2
+relay (no band), 60 s              peak 70.21  ageing -41.1%  duty 14.44%  water 0.416  act 101.0
+relay, 60 s, noise 1               peak 70.61  ageing -44.0%  duty 16.22%  water 0.467  act 87.9
+tau 1.2                            peak 70.05  ageing -48.4%  duty 26.53%  water 0.764  act 11.0
+lat 5min                           peak 71.09  ageing -48.2%  duty 20.65%  water 0.595  act 8.0
