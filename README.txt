@@ -15,6 +15,14 @@ Contents and what each file reproduces
 Note: the cycle-mean pressures in p12_stats.py are reconstructed from the end values 9.18 -> 9.35 bar and the reported slope.
 Run:  python3 p12_stats.py ; python3 p12_thermal.py
 
+Added in version 1.1.0 (round-4 revision)
+  p12_calibration.py   Sects. 2.6 and 3.3: ridge-penalised calibration on cycles 1-4 and prediction of cycles 5-7
+  p12_sampling.py      Sect. 3.4 and Table 3: controller sampling interval (10-120 s), noise, width of the hysteresis band
+  p12_results_calibration.txt, p12_results_sampling.txt   their outputs
+Run:  python3 p12_calibration.py ; python3 p12_sampling.py
+Note: p12_sampling.py computes the 48-min cycle phases in whole seconds and gives nine activations and 0.534 m3 in the base
+case, as in the paper; p12_thermal.py computes them in floating-point hours and gives ten activations and 0.535 m3.
+
 Requirements: Python 3.10 or later and the packages in requirements.txt
 (tested with Python 3.13, numpy 2.5, scipy 1.18, pandas 3.0, statsmodels 0.15).
 Section, table and equation numbers refer to the revised version of the paper.
